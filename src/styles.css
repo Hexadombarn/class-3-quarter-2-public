@@ -3524,3 +3524,8 @@ th[aria-sort="descending"] .th-sort::after {
     display: none;
   }
 }
+
+/* Скрытие элементов через атрибут hidden, даже если у класса задан display */
+[hidden] {
+  display: none !important;
+}

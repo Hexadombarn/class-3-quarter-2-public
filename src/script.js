@@ -2837,6 +2837,8 @@
     setSyncStatus('live', updated ? 'Данные на ' + updated : 'Данные загружены');
 
     if (OFFLINE) {
+      const refreshButton = $('#refresh-button');
+      if (refreshButton) refreshButton.hidden = true;
       refreshSubjectReports();
       return;
     }
